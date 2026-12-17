@@ -1,5 +1,4 @@
-Lab_3_Report
-# Report on lab2
+#Lab_3_Report
 
 ## Завдання на лабораторну роботу.
 
